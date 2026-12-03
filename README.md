@@ -17,6 +17,7 @@ Hệ thống gồm hai thành phần:
 - Raspberry Pi 4: chạy RPC server C++, kết nối camera, xử lý khuôn mặt và lưu dữ liệu CSV.
 
 # 3. Cấu trúc thư mục
+```text
 RPC-attendance-Pi4/
 ├── gui_client.py                  # Giao diện PySide6 trên laptop
 ├── rpc_client.py                  # Tạo request và gọi RPC tới Pi
@@ -59,6 +60,7 @@ RPC-attendance-Pi4/
 ├── database/
 │   ├── database.csv               # Thông tin và đặc trưng khuôn mặt nhân viên
 │   └── attendance.csv             # Lịch sử chấm công, tạo khi ghi lần đầu
+```
 
 # 4. Cách chạy chương trình
 - Biên dịch chương trình trên Pi (server):
